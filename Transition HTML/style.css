@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+#main {
+  height: 100%;
+  width: 100%;
+  background: white;
+}
+
+#nav {
+  height: 50px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#nav-part1 {
+  margin: 50px;
+  padding: 1px 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  border: 2px solid black;
+  border-radius: 20px;
+}
+
+#nav-part2 {
+  text-transform: uppercase;
+  font-size: 20px;
+  margin-top: 40px;
+}
+
+#nav-part3 {
+  padding: 40px;
+}
+
+#nav-btn,
+#nav-btn2 {
+  margin: 1px;
+  padding: 8px 12px;
+  font-size: 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#nav-btn {
+  background-color: white;
+  border: 2px solid black;
+}
+
+#nav-btn2 {
+  background-color: rgb(247, 78, 78);
+  border: 2px solid rgb(237, 14, 14);
+  color: white;
+}
+
+#nav-part4 {
+  font-size: 60px;
+  text-align: center;
+  margin-top: 60px;
+}
+
+#hd {
+  position: absolute;
+  top: 90%;
+  left: 50px;
+}
+
+#hd2 {
+  position: absolute;
+  top: 90%;
+  right: 50px;
+}
+
+#icon {
+  position: absolute;
+  top: 87%;
+  right: 80px;
+}
+
+#a {
+  padding: 3px;
+  transition: all 0.3s ease;
+}
+
+/* Cube Gallery Styles */
+.cube-wrapper {
+  perspective: 1000px;
+  width: 400px;
+  height: 400px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.cube {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 1s ease-in-out;
+}
+
+.cube-face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  backface-visibility: hidden;
+}
+
+/* Simulate sides of cube */
+.cube-face:nth-child(1) { transform: rotateY(0deg) translateZ(200px); }
+.cube-face:nth-child(2) { transform: rotateY(90deg) translateZ(200px); }
+.cube-face:nth-child(3) { transform: rotateY(180deg) translateZ(200px); }
+.cube-face:nth-child(4) { transform: rotateY(270deg) translateZ(200px); }
+
+/* Optional hover style for buttons and links */
+a:hover, button:hover {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
